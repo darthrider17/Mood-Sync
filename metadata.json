@@ -1,0 +1,5 @@
+{
+  "name": "MoodSync AI",
+  "description": "AI-powered background music recommendation engine for content creators. Upload video or photos to get instant, mood-matched royalty-free music suggestions.",
+  "requestFramePermissions": []
+}
